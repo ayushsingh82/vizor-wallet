@@ -8190,7 +8190,7 @@ name = "zakura-pir-enhance"
 version = "0.1.0"
 source = "git+https://github.com/zakura-core/wallet-libraries.git?rev=fb17c6a34#fb17c6a3489d6b53a63fc3e35c960a528d52bb10"
 dependencies = [
- "base64",
+ "base64 0.22.1",
  "hex",
  "ipir-sp",
  "rand 0.8.7",
